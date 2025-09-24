@@ -1,0 +1,31 @@
+[project]
+name = "latency-service"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Anoop Vasant Kumar",email = "anoopvasa@gmail.com"}
+]
+readme = "README.md"
+requires-python = "3.11.10"
+dependencies = [
+    "fastapi (>=0.117.1,<0.118.0)",
+    "uvicorn[standard] (>=0.37.0,<0.38.0)",
+    "orjson (>=3.11.3,<4.0.0)",
+    "pydantic (>=2.8,<3.0)",
+    "redis[standard] (>=6.4.0,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=8.4.2,<9.0.0)",
+    "pytest-asyncio (>=1.2.0,<2.0.0)",
+    "httpx (>=0.28.1,<0.29.0)",
+    "ruff (>=0.13.1,<0.14.0)",
+    "black (>=25.9.0,<26.0.0)",
+    "pytest-benchmark (>=5.1.0,<6.0.0)"
+]
